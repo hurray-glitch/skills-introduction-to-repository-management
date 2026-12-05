@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @hurray-glitch
+/src/backend/database.py      @hurray-glitch
+/src/backend/routers/auth.py  @hurray-glitch
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @hurray-glitch
